@@ -22,7 +22,7 @@ Before you deploy the application, make sure you have the following:
    ```
 2. Navigate to the project directory:
    ```bash
-   cd weather
+   cd src
    ```
 
 3. **Set up Python virtual environment** (for backend):
