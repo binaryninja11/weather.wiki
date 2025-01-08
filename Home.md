@@ -109,5 +109,5 @@ Contributions are welcome! If you'd like to improve the app, please follow these
 ---
 
 ## **License**
-This project is licensed under the [[MIT License](https://chatgpt.com/c/link-to-license)](link-to-license).
+This project is licensed under the [[MIT License](https://github.com/binaryninja11/weather/wiki/LICENSE)](link-to-license).
 
