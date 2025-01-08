@@ -1,4 +1,5 @@
 # Weather app
+```
 
 weather-app/
 ├── app/
@@ -25,3 +26,5 @@ weather-app/
 ├── run.py                  # Entry point for running the Flask app
 ├── README.md               # Project description and setup instructions
 └── CONTRIBUTING.md         # Guidelines for contributing to the project
+
+```
