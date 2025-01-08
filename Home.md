@@ -111,6 +111,3 @@ Contributions are welcome! If you'd like to improve the app, please follow these
 ## **License**
 This project is licensed under the [[MIT License](https://chatgpt.com/c/link-to-license)](link-to-license).
 
----
-
-This Wiki structure ensures a clear and professional presentation of your project. It provides all necessary information while remaining easy to navigate.
