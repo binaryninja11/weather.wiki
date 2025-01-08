@@ -72,7 +72,7 @@ The Weather App can be deployed on Microsoft Azure using the following steps:
 3. Set up the OpenWeatherMap API key as an environment variable in Azure's application settings.
 4. Access the app via the Azure URL.
 
-For detailed deployment instructions, refer to the [[Deployment Guide](https://github.com/binaryninja11/weather/wiki/LICENSE)](link-to-deployment-instructions).
+For detailed deployment instructions, refer to the [[Deployment Guide](https://github.com/binaryninja11/weather/deployments)](link-to-deployment-instructions).
 
 ---
 
