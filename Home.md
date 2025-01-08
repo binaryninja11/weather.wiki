@@ -39,7 +39,7 @@ The Weather App is a simple web application that fetches and displays real-time 
 
 2. Navigate to the project directory:
    ```bash
-   cd weather-app
+   cd src
    ```
 
 3. Install dependencies:
